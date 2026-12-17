@@ -1,12 +1,16 @@
 {
   "name": "codekagu",
+  "displayName": "CodeKagu",
   "version": "0.1.0",
   "description": "Check saved CodeKagu findings against the current GitHub pull request, its discussion and your team's repository guidance.",
   "author": {
     "name": "CodeKagu",
     "url": "https://codekagu.com"
   },
-  "homepage": "https://codekagu.com/docs/integrations/claude-code",
+  "homepage": "https://codekagu.com",
+  "repository": "https://github.com/codekagu/claude-plugin",
+  "documentationUrl": "https://codekagu.com/docs/integrations/claude-code",
+  "termsOfServiceUrl": "https://codekagu.com/terms/",
   "privacyPolicyUrl": "https://codekagu.com/privacy/",
   "license": "Proprietary",
   "keywords": ["code-review", "github", "pull-requests"]
