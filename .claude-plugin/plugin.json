@@ -1,0 +1,13 @@
+{
+  "name": "codekagu",
+  "version": "0.1.0",
+  "description": "Check saved CodeKagu findings against the current GitHub pull request, its discussion and your team's repository guidance.",
+  "author": {
+    "name": "CodeKagu",
+    "url": "https://codekagu.com"
+  },
+  "homepage": "https://codekagu.com/docs/integrations/claude-code",
+  "privacyPolicyUrl": "https://codekagu.com/privacy/",
+  "license": "Proprietary",
+  "keywords": ["code-review", "github", "pull-requests"]
+}

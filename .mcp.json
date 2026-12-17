@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "codekagu": {
+      "type": "http",
+      "url": "https://app.codekagu.com/api/mcp",
+      "oauth": { "scopes": "read" }
+    }
+  }
+}
